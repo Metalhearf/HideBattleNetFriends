@@ -1,8 +1,8 @@
-## Interface: 16001
+## Interface: 16002
 ## Title: HideBattleNetFriends
 ## Notes: Hides Battle.net friends and real names from the in-game UI, with profiles and friend filters.
 ## Author: Metalhearf
-## Version: 2.3.2
+## Version: 2.3.3
 ## SavedVariables: HideBattleNetFriendsDB
 
 ## IconTexture: Interface\AddOns\HideBattleNetFriends\Logo\HideBattleNetFriends64
